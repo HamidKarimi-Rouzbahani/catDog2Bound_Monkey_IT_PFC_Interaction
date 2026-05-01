@@ -2,7 +2,9 @@
 Dynamic Reversal of IT-PFC Information Flow Orchestrates Visual Categorization Under Perceptual Uncertainty
 This repository contains the MATLAB code used for the analyses reported in the paper:
 
-> *Authors: Zahra Abouhadi, Hamid Karimi-Rouzbahani 
+> *Authors: Zahra Abouhadi, Hamid Karimi-Rouzbahani
+>
+> Please cite as: Abouhadi, Z., & Karimi-Rouzbahani, H. (2025). Dynamic Reversal of IT-PFC Information Flow Orchestrates Visual Categorization Under Perceptual Uncertainty. bioRxiv, 2025-12.
 
 
 This repository contains the complete MATLAB analysis pipeline for our paper on how the brain dynamically routes information between the inferotemporal cortex (IT) and prefrontal cortex (PFC) during visual categorization under ambiguity.
